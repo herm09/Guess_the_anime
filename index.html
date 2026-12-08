@@ -1,52 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guess the anime</title>
+    <meta name="description" content="Quiz : devine l'anime à partir de son image.">
     <link rel="stylesheet" href="style2.css">
 </head>
-<body> 
-    <div class="container">
-        <div class="animes">
-            <div class="images">
-                <img class="hidden anime" src="Images/yato_noragami.png" alt="Noragami">
-                <img class="hidden anime" src="Images/tokyo_revengers.png" alt="Tokyo Revengers">
-                <img class="hidden anime" src="Images/black_clover.png" alt="Black Clover">
-                <img class="hidden anime" src="Images/one_punch_man.png" alt="One punch man">
-                <img class="hidden anime" src="Images/horimiya.png" alt="Horimiya">
-                <img class="hidden anime" src="Images/hataraku_saibo.png" alt="Hataraku Saibo">
-                <img class="hidden anime" src="Images/mahoutsukai_no_yome.png" alt="Mahoutsukai no Yome">
-                <img class="hidden anime" src="Images/orange.png" alt="Orange">
-                <img class="hidden anime" src="Images/tsukiuta.png" alt="Tsukiuta">
-                <img class="hidden anime" src="Images/shokugeki_no_soma.png" alt="Shokugeki no Soma">
-            </div>
-        </div>
-        
-    </div>
-    
+<body>
+    <header class="entete">
+        <h1>Guess the anime</h1>
+        <p class="score">Score : <span id="score">0</span> / <span id="total">0</span></p>
+        <button class="button" type="button" aria-expanded="false">Règles</button>
+        <p class="regles" hidden>
+            Bienvenue sur le quiz ! Pour y jouer, clique sur un des 4 choix proposés,
+            puis attends que la bonne réponse s'affiche pour découvrir le nouvel anime à deviner. Bon courage !
+        </p>
+    </header>
+
+    <main class="container">
+        <div class="animes" role="img" aria-label="Image de l'anime à deviner"></div>
+        <p class="reponse" aria-live="polite"></p>
+    </main>
+
     <div class="choix">
-        <div class="bouton">
-            <h1 class="button">Règles</h1>
-        </div>
-        <div class="gauche">
-            <div class="answer1">
-                <div class="choix1"><p>Choix 1</p></div>
-            </div>
-            <div class="answer2">
-                <div class="choix2"><p>Choix 2</p></div>
-            </div>
-        </div>
-        <div class="droite">
-            <div class="answer3">
-                <div class="choix3"><p>Choix 3</p></div>
-            </div>
-            <div class="answer4">
-                <div class="choix4"><p>Choix 4</p></div>
-            </div>
-        </div>
+        <button class="answer" type="button">Choix 1</button>
+        <button class="answer" type="button">Choix 2</button>
+        <button class="answer" type="button">Choix 3</button>
+        <button class="answer" type="button">Choix 4</button>
     </div>
+
     <script src="main2.js"></script>
 </body>
 </html>
